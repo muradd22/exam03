@@ -142,4 +142,4 @@ fun CountdownTimerScreen(viewModel: TimerViewModel = viewModel()) {
 }
 ```
 
-<img src="kotlin.png">"# examen03" 
+<img src="kotlin.png">
